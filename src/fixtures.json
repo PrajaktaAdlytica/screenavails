@@ -1,0 +1,161 @@
+{
+  "label": "DEMO · SIMULATED DATA",
+  "schemaVersion": "1.0",
+  "exportedAt": "2026-11-25T08:50:00Z",
+  "records": [
+    {
+      "label": "DEMO · SIMULATED DATA",
+      "schemaVersion": "1.0",
+      "caseId": "SA-AV-001",
+      "title": "North Relay",
+      "organization": "Morrowbank Distribution",
+      "offerRequest": {
+        "territory": "Canada",
+        "platform": "SVOD",
+        "languages": [
+          "English",
+          "French"
+        ],
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "NR-GR-014",
+          "kind": "Original grant",
+          "clause": "2(a)",
+          "signedDate": "2025-02-12",
+          "version": "executed v1",
+          "excerpt": "Distributor may sublicense English- and French-language SVOD rights in Canada from January 1, 2026 through December 31, 2028."
+        },
+        {
+          "sourceId": "NR-AM-002",
+          "kind": "Later amendment",
+          "clause": "1(b)",
+          "signedDate": "2026-09-08",
+          "version": "executed v1",
+          "excerpt": "Effective January 1, 2027, §2(a) is amended for Canada to reserve French-language SVOD sublicensing to Licensor through December 31, 2027. English-language SVOD sublicensing remains as granted."
+        }
+      ],
+      "proposedFinding": "English may proceed. French-language SVOD is reserved. The amendment changes the original grant for the full requested window.",
+      "unresolvedGap": null,
+      "assignedReviewer": {
+        "name": "Mira Sen",
+        "role": "Simulated rights specialist"
+      },
+      "nextAction": "Share the simulated English-only decision with the deal desk.",
+      "reviewedDecision": {
+        "status": "approved_partial",
+        "controllingSource": {
+          "sourceId": "NR-AM-002",
+          "clause": "1(b)"
+        },
+        "rationale": "The amendment reserves French-language sublicensing for the full requested window. The original English grant still applies.",
+        "approvedScope": {
+          "territory": "Canada",
+          "platform": "SVOD",
+          "languages": [
+            "English"
+          ],
+          "startDate": "2027-01-01",
+          "endDate": "2027-12-31"
+        },
+        "withheldLanguages": [
+          "French"
+        ],
+        "reviewer": {
+          "name": "Mira Sen",
+          "role": "Simulated rights specialist"
+        },
+        "recordedAt": "2026-11-25T08:41:00Z"
+      },
+      "decisionHistory": [
+        {
+          "status": "awaiting_reviewer",
+          "actor": "Simulated document AI",
+          "time": "2026-11-25T08:36:00Z"
+        },
+        {
+          "status": "approved_partial",
+          "actor": "Mira Sen",
+          "time": "2026-11-25T08:41:00Z"
+        }
+      ],
+      "exportStatus": {
+        "status": "exported",
+        "format": "application/json",
+        "exportedAt": "2026-11-25T08:50:00Z"
+      }
+    },
+    {
+      "label": "DEMO · SIMULATED DATA",
+      "schemaVersion": "1.0",
+      "caseId": "SA-AV-002",
+      "title": "Ivory Weather",
+      "organization": "Morrowbank Distribution",
+      "offerRequest": {
+        "territory": "United Kingdom",
+        "platform": "SVOD",
+        "languages": [
+          "English"
+        ],
+        "startDate": "2027-04-01",
+        "endDate": "2027-09-30"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "IW-GR-009",
+          "kind": "Original grant",
+          "clause": "3(a)",
+          "signedDate": "2025-05-17",
+          "version": "executed v1",
+          "excerpt": "Distributor may sublicense English-language SVOD rights in the United Kingdom from January 1, 2026 through December 31, 2027."
+        },
+        {
+          "sourceId": "IW-AM-003",
+          "kind": "Later amendment",
+          "clause": "2",
+          "signedDate": "2026-10-19",
+          "version": "executed v1",
+          "excerpt": "The platform exceptions in executed Schedule B supersede §3(a) where they apply."
+        }
+      ],
+      "proposedFinding": "Availability undetermined. Obtain executed Schedule B and compare the platform exception before release.",
+      "unresolvedGap": "Executed Schedule B is missing. Its scope and whether it changes the requested window cannot be verified.",
+      "assignedReviewer": {
+        "name": "Jonah Vale",
+        "role": "Simulated rights specialist"
+      },
+      "nextAction": "Request executed Schedule B from the simulated archive operator and reassign for review after receipt.",
+      "reviewedDecision": {
+        "status": "open_insufficient_evidence",
+        "controllingSource": null,
+        "rationale": "The signed amendment refers to a superseding schedule that is outside the sample agreement set.",
+        "approvedScope": null,
+        "withheldLanguages": [],
+        "reviewer": {
+          "name": "Jonah Vale",
+          "role": "Simulated rights specialist"
+        },
+        "recordedAt": "2026-11-25T08:46:00Z"
+      },
+      "decisionHistory": [
+        {
+          "status": "awaiting_reviewer",
+          "actor": "Simulated document AI",
+          "time": "2026-11-25T08:38:00Z"
+        },
+        {
+          "status": "open_insufficient_evidence",
+          "actor": "Jonah Vale",
+          "time": "2026-11-25T08:46:00Z"
+        }
+      ],
+      "exportStatus": {
+        "status": "exported",
+        "format": "application/json",
+        "exportedAt": "2026-11-25T08:50:00Z"
+      }
+    }
+  ]
+}
