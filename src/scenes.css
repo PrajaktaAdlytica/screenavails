@@ -136,3 +136,4 @@
 .news-story { max-width: 55rem; padding-top: clamp(2rem, 5vw, 4.5rem); }
 .news-story h2 { margin-block: 1rem; }
 .news-story__byline, .news-story > time { color: var(--muted); }
+.pricing-currency { margin: 0 0 .9rem; color: var(--muted); font-size: .9rem; font-weight: 650; }

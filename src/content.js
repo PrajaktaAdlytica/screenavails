@@ -2,6 +2,7 @@ export const company = {
   address: ['ul. Julianowska 72J', '05-500 Julianów', 'POLAND'],
   email: 'hello@screenavails.com',
   quoteCurrency: 'PLN',
+  quoteCurrencyName: 'Polish złoty',
 };
 
 export const funding = {

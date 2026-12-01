@@ -94,7 +94,7 @@ function PreviewForm({ pilot = false }) {
 export function Pilot() {
   return <>
     <PageFrame kicker="Paid Rights Availability evaluation" title="Replay past decisions across 100 eligible titles." description="Compare the same offers against your current rights workflow. Agree the reviewer, baseline, and success rules before the scoped evaluation starts." actions={<LinkButton to="#pilot-form" surface="pilot">Scope the evaluation</LinkButton>}>
-      <div className="module-showcase module-showcase--rose"><Icon name="file-text" size={32} /><h2>Evaluation scope</h2><DefinitionRows rows={ [['Pilot quote', 'Agreed after discovery'], ['Annual plan', `Quoted in ${company.quoteCurrency}`], ['Required records', 'Authorized executed grants and amendments'], ['Decision authority', 'Named rights reviewer']] } /></div>
+      <div className="module-showcase module-showcase--rose"><Icon name="file-text" size={32} /><h2>Evaluation scope</h2><DefinitionRows rows={ [['Pilot quote', `Agreed after discovery in ${company.quoteCurrency}`], ['Annual plan', `Quoted in ${company.quoteCurrency}`], ['Required records', 'Authorized executed grants and amendments'], ['Decision authority', 'Named rights reviewer']] } /></div>
     </PageFrame>
     <section className="section pilot-page"><div className="pilot-page__steps"><h2>Before the comparison.</h2><ol>{pilotSteps.map(([title, detail]) => <li key={title}><h3>{title}</h3><p>{detail}</p></li>)}</ol><a href="/resources/evaluation-scorecard">See the evaluation scorecard</a></div><div id="pilot-form"><PreviewForm pilot /></div></section>
   </>;

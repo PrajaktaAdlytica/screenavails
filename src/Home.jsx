@@ -193,11 +193,14 @@ export function UseCaseCards({ rail = false }) {
 
 export function PriceCards() {
   const prices = [
-    ['Public walkthrough', 'Free preview', 'Inspect two fictional cases and export a simulated decision. Opens without an account.', 'Explore demo', '/demo'],
-    ['Paid Rights Availability evaluation', 'Scoped quote', 'Replay prior decisions across 100 eligible titles, with agreed baseline, permissions and reviewer.', 'Request paid pilot', '/pilot'],
+    ['Public walkthrough', `0 ${company.quoteCurrency}`, 'Inspect two fictional cases and export a simulated decision. Opens without an account.', 'Explore demo', '/demo'],
+    ['Paid Rights Availability evaluation', `Quoted in ${company.quoteCurrency}`, 'Replay prior decisions across 100 eligible titles, with agreed baseline, permissions and reviewer.', 'Request paid pilot', '/pilot'],
     ['Proposed annual scope', `Quoted in ${company.quoteCurrency}`, 'Annual pricing depends on the active title catalog and licensed sales team. Other modules are quoted separately.', 'Discuss annual scope', '/pilot?module=rights-availability'],
   ];
-  return <div className="price-grid">{prices.map(([name, price, description, label, link], index) => <article className={'price-card' + (index === 1 ? ' price-card--lead' : '')} data-reveal key={name}><Icon name={['film-strip', 'file-text', 'folders'][index]} size={27} /><h3>{name}</h3><p className="price-card__amount">{price}</p><p>{description}</p><LinkButton to={link} variant={index === 1 ? 'primary' : 'outline'} surface="pricing">{label}</LinkButton></article>)}</div>;
+  return <>
+    <p className="pricing-currency">Pricing in {company.quoteCurrencyName} ({company.quoteCurrency})</p>
+    <div className="price-grid">{prices.map(([name, price, description, label, link], index) => <article className={'price-card' + (index === 1 ? ' price-card--lead' : '')} data-reveal key={name}><Icon name={['film-strip', 'file-text', 'folders'][index]} size={27} /><h3>{name}</h3><p className="price-card__amount">{price}</p><p>{description}</p><LinkButton to={link} variant={index === 1 ? 'primary' : 'outline'} surface="pricing">{label}</LinkButton></article>)}</div>
+  </>;
 }
 
 function EvidenceStory({ stage, onStage }) {
