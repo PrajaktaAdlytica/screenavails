@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
-import { modules, pilotSteps, scorecard, solutions, story } from './content.js';
+import { company, modules, pilotSteps, scorecard, solutions, story } from './content.js';
 import { DemoBadge, FAQ, Icon, LinkButton } from './ui.jsx';
 
 const clips = [
@@ -13,7 +13,7 @@ const clips = [
 
 export function LanguageTracks({ detailed = false }) {
   return <div className={'language-tracks' + (detailed ? ' language-tracks--dated' : '')}>
-    {detailed && <div className="track-dates"><span>Jan 1, 2027</span><span>Dec 31, 2027</span></div>}
+    {detailed && <div className="track-dates"><span>1 Jan 2027</span><span>31 Dec 2027</span></div>}
     <div className="language-track"><strong>English <span>·</span> May proceed</strong><div className="track-line track-line--eligible" aria-hidden="true" /></div>
     <div className="language-track"><strong>French <span>·</span> Reserved</strong><div className="track-line track-line--reserved" aria-hidden="true" /></div>
     <div className={detailed ? 'track-playhead track-playhead--start' : 'track-playhead'} aria-hidden="true"><i /></div>
@@ -195,7 +195,7 @@ export function PriceCards() {
   const prices = [
     ['Public walkthrough', 'Free preview', 'Inspect two fictional cases and export a simulated decision. Opens without an account.', 'Explore demo', '/demo'],
     ['Paid Rights Availability evaluation', 'Scoped quote', 'Replay prior decisions across 100 eligible titles, with agreed baseline, permissions and reviewer.', 'Request paid pilot', '/pilot'],
-    ['Proposed annual scope', '$48,000 / year', 'Annual price hypothesis, scoped by active title catalog and licensed sales team. Other modules are quoted separately.', 'Discuss annual scope', '/pilot?module=rights-availability'],
+    ['Proposed annual scope', `Quoted in ${company.quoteCurrency}`, 'Annual pricing depends on the active title catalog and licensed sales team. Other modules are quoted separately.', 'Discuss annual scope', '/pilot?module=rights-availability'],
   ];
   return <div className="price-grid">{prices.map(([name, price, description, label, link], index) => <article className={'price-card' + (index === 1 ? ' price-card--lead' : '')} data-reveal key={name}><Icon name={['film-strip', 'file-text', 'folders'][index]} size={27} /><h3>{name}</h3><p className="price-card__amount">{price}</p><p>{description}</p><LinkButton to={link} variant={index === 1 ? 'primary' : 'outline'} surface="pricing">{label}</LinkButton></article>)}</div>;
 }

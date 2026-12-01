@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
-import { modules, pilotSteps, scorecard, solutions, sources } from './content.js';
+import { company, modules, pilotSteps, scorecard, solutions, sources } from './content.js';
 import { LanguageTracks, ModuleCards, PriceCards, UseCaseCards } from './Home.jsx';
-import { Closing, DefinitionRows, DemoBadge, FAQ, Icon, LinkButton, PageFrame, Territory } from './ui.jsx';
+import { Closing, CompanyContact, DefinitionRows, DemoBadge, FAQ, Icon, LinkButton, PageFrame, Territory } from './ui.jsx';
 
 const params = new URLSearchParams(window.location.search);
 
@@ -94,14 +94,14 @@ function PreviewForm({ pilot = false }) {
 export function Pilot() {
   return <>
     <PageFrame kicker="Paid Rights Availability evaluation" title="Replay past decisions across 100 eligible titles." description="Compare the same offers against your current rights workflow. Agree the reviewer, baseline, and success rules before the scoped evaluation starts." actions={<LinkButton to="#pilot-form" surface="pilot">Scope the evaluation</LinkButton>}>
-      <div className="module-showcase module-showcase--rose"><Icon name="file-text" size={32} /><h2>Evaluation scope</h2><DefinitionRows rows={ [['Pilot quote', 'Agreed after discovery'], ['Annual price hypothesis', '$48,000 / year'], ['Required records', 'Authorized executed grants and amendments'], ['Decision authority', 'Named rights reviewer']] } /></div>
+      <div className="module-showcase module-showcase--rose"><Icon name="file-text" size={32} /><h2>Evaluation scope</h2><DefinitionRows rows={ [['Pilot quote', 'Agreed after discovery'], ['Annual plan', `Quoted in ${company.quoteCurrency}`], ['Required records', 'Authorized executed grants and amendments'], ['Decision authority', 'Named rights reviewer']] } /></div>
     </PageFrame>
     <section className="section pilot-page"><div className="pilot-page__steps"><h2>Before the comparison.</h2><ol>{pilotSteps.map(([title, detail]) => <li key={title}><h3>{title}</h3><p>{detail}</p></li>)}</ol><a href="/resources/evaluation-scorecard">See the evaluation scorecard</a></div><div id="pilot-form"><PreviewForm pilot /></div></section>
   </>;
 }
 
 export function Contact() {
-  return <><PageFrame kicker="Contact" title="Talk to us about your rights workflow." description="Ask a product question, share feedback on the fictional walkthrough or discuss a scoped comparison." /><section className="section pilot-page"><div className="pilot-page__steps"><h2>What can we help with?</h2><p>Choose a topic that matches your question. For a paid evaluation, the pilot page shows the records and review roles to prepare.</p><LinkButton to="/pilot" variant="outline" surface="contact">Review pilot scope</LinkButton></div><PreviewForm /></section></>;
+  return <><PageFrame kicker="Contact" title="Talk to us about your rights workflow." description="Ask a product question, share feedback on the fictional walkthrough or discuss a scoped comparison." /><section className="section pilot-page"><div className="pilot-page__steps"><h2>What can we help with?</h2><CompanyContact /><p>Choose a topic that matches your question. For a paid evaluation, the pilot page shows the records and review roles to prepare.</p><LinkButton to="/pilot" variant="outline" surface="contact">Review pilot scope</LinkButton></div><PreviewForm /></section></>;
 }
 
 export function SignIn() {

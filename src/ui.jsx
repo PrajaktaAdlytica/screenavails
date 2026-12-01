@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { faq, modules, solutions } from './content.js';
+import { company, faq, funding, modules, solutions } from './content.js';
 import { recordEvent } from './storage.js';
 
 export function Icon({ name, size = 20 }) {
@@ -25,6 +25,22 @@ export function LinkButton({ to, children, variant = 'primary', surface = 'site'
 
 export function DemoBadge() {
   return <span className="demo-badge">DEMO · SIMULATED DATA</span>;
+}
+
+export function FundingAnnouncement() {
+  return <aside className="funding-announcement" aria-label="Funding announcement">
+    <div className="funding-announcement__inner">
+      <p><time dateTime={funding.date}>{funding.dateLabel}</time><span>ScreenAvails announces <strong>{funding.amount}</strong> in funding from <strong>{funding.investor}</strong>.</span></p>
+      <a href={funding.path}>Read the announcement <Icon name="arrow-up-right" size={14} /></a>
+    </div>
+  </aside>;
+}
+
+export function CompanyContact() {
+  return <address className="company-contact">
+    {company.address.map(line => <span key={line}>{line}</span>)}
+    <span className="company-contact__email">{company.email}</span>
+  </address>;
 }
 
 export function PageFrame({ kicker, title, description, actions, children, variant = '' }) {
@@ -77,6 +93,7 @@ const resourcesNav = [
   ['Evaluation scorecard', '/resources/evaluation-scorecard', 'See how the paid pilot is measured'],
   ['Trust and review controls', '/trust', 'See who approves a release decision'],
   ['Research sources', '/sources', 'Explore the market references'],
+  ['News', '/news', 'Read ScreenAvails announcements'],
   ['Contact', '/contact', 'Ask about your rights workflow'],
 ];
 
@@ -141,7 +158,7 @@ const footerGroups = [
   ['Product', [['Platform', '/platform'], ...modules.map(module => [module.name, '/products/' + module.slug])]],
   ['Rights workflows', [['All use cases', '/solutions'], ...solutions.map(solution => [solution.name, '/solutions/' + solution.slug])]],
   ['Evaluation', [['Public demo', '/demo'], ['Paid pilot', '/pilot'], ['Pricing', '/pricing'], ['Evaluation scorecard', '/resources/evaluation-scorecard'], ['Research sources', '/sources']]],
-  ['Company', [['About', '/about'], ['Trust and governance', '/trust'], ['Contact', '/contact'], ['Workspace sign in', '/sign-in']]],
+  ['Company', [['About', '/about'], ['News', '/news'], ['Trust and governance', '/trust'], ['Contact', '/contact'], ['Workspace sign in', '/sign-in']]],
 ];
 
 export function Footer({ motion, setMotion, showPilot }) {
@@ -158,7 +175,7 @@ export function Footer({ motion, setMotion, showPilot }) {
       </div>
     </div>
     <div className="footer__inner">
-      <div className="footer__brand"><Brand /><p>Rights availability for independent film and television distribution.</p><a className="footer__help" href="/contact?topic=access">Get workspace help <Icon name="arrow-up-right" size={14} /></a></div>
+      <div className="footer__brand"><Brand /><p>Rights availability for independent film and television distribution.</p><CompanyContact /><a className="footer__help" href="/contact?topic=access">Get workspace help <Icon name="arrow-up-right" size={14} /></a></div>
       <nav className="footer__nav" aria-label="Footer">
         {footerGroups.map(([label, entries]) => <div key={label}><h2>{label}</h2><ul>{entries.map(([text, to]) => <li key={to}><a href={to}>{text}</a></li>)}</ul></div>)}
       </nav>

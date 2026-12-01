@@ -125,3 +125,14 @@
   .footer__nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem .8rem; }
   .footer__nav a { padding-block: .5rem; }
 }
+
+.funding-announcement { background: #f6edf0; color: #4b2130; border-bottom: 1px solid #e3cdd5; }
+.funding-announcement__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1.25rem; max-width: var(--max); margin-inline: auto; padding: .65rem var(--pad); font-size: .86rem; }
+.funding-announcement p { display: flex; flex-wrap: wrap; gap: .15rem .8rem; margin: 0; line-height: 1.45; }
+.funding-announcement time { font-weight: 650; }
+.funding-announcement a { display: inline-flex; align-items: center; gap: .3rem; min-height: 1.65rem; font-weight: 650; }
+.company-contact { display: grid; gap: .15rem; margin: .75rem 0 1rem; font: inherit; line-height: 1.55; color: var(--muted); overflow-wrap: anywhere; }
+.company-contact__email { margin-top: .35rem; }
+.news-story { max-width: 55rem; padding-top: clamp(2rem, 5vw, 4.5rem); }
+.news-story h2 { margin-block: 1rem; }
+.news-story__byline, .news-story > time { color: var(--muted); }

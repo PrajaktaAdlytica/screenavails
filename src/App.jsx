@@ -1,11 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { BuyerAccount, DemoLanding, Workbench } from './Demo.jsx';
 import { Home } from './Home.jsx';
+import { FundingNews, News } from './News.jsx';
 import { Contact, EvaluationScorecard, Information, Pilot, Platform, Pricing, ProductPage, SignIn, SolutionsPage, SourcesPage } from './Pages.jsx';
-import { modules, solutions } from './content.js';
+import { funding, modules, solutions } from './content.js';
 import { useMarketingMotion } from './motion.js';
 import { readLocal, recordEvent, writeLocal } from './storage.js';
-import { Footer, Header, LinkButton, PageFrame } from './ui.jsx';
+import { Footer, FundingAnnouncement, Header, LinkButton, PageFrame } from './ui.jsx';
 
 const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
 const product = modules.find(item => pathname === '/products/' + item.slug);
@@ -22,6 +23,8 @@ const routes = {
   '/resources/evaluation-scorecard': [EvaluationScorecard, 'Evaluation scorecard'],
   '/sources': [SourcesPage, 'Sources'],
   '/about': [Information, 'About'],
+  '/news': [News, 'News'],
+  [funding.path]: [FundingNews, `${funding.amount} in funding from ${funding.investor}`],
   '/contact': [Contact, 'Contact'],
   '/sign-in': [SignIn, 'Workspace access'],
   '/privacy': [Information, 'Privacy'],
@@ -69,7 +72,7 @@ export function App() {
 
   return <div id="top" className="site-shell" data-motion={motion && !mediaReduced ? 'on' : 'off'}>
     <a className="skip-link" href="#main">Skip to content</a><Header pathname={pathname} />
-    <main id="main" ref={main} data-page={product?.slug ?? (pathname.slice(1).replaceAll('/', '-') || 'home')}>{content}</main>
+    <main id="main" ref={main} data-page={product?.slug ?? (pathname.slice(1).replaceAll('/', '-') || 'home')}><FundingAnnouncement />{content}</main>
     <Footer showPilot={isHome} motion={motion && !mediaReduced} setMotion={setMotionPreference} />
   </div>;
 }

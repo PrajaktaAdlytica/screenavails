@@ -1,3 +1,18 @@
+export const company = {
+  address: ['ul. Julianowska 72J', '05-500 Julianów', 'POLAND'],
+  email: 'hello@screenavails.com',
+  quoteCurrency: 'PLN',
+};
+
+export const funding = {
+  path: '/news/screenavails-gama-vc-funding',
+  amount: 'US$775,000',
+  investor: 'GAMA VC',
+  investorUrl: 'https://gamavc.com/',
+  date: '2026-01-18',
+  dateLabel: '18 January 2026',
+};
+
 export const modules = [
   {
     slug: 'rights-intake',
@@ -101,7 +116,7 @@ export const faq = [
   ['What does the AI decide?', 'It proposes source-linked findings and flags possible overlaps or gaps. An authorized rights specialist decides which scope can be released. Ambiguous precedence stays open.'],
   ['What do you need for a paid evaluation?', 'An authorized title set, executed grants and amendments, past decisions, an agreed baseline and a named reviewer. Your team confirms the signer and decision owner.'],
   ['Can we compare with our existing rights platform?', 'Yes. The proposed comparison uses your current platform, deal grid and review steps. File formats, mappings and any integration work are scoped during discovery.'],
-  ['How is pricing scoped?', 'The paid Rights Availability evaluation receives a separate quote. The proposed annual fee is $48,000, scoped by the active title catalog and licensed team.'],
+  ['How is pricing scoped?', `The paid Rights Availability evaluation and annual subscription are quoted separately in ${company.quoteCurrency}. Annual pricing depends on the active title catalog and licensed team.`],
 ];
 
 export const scorecard = [

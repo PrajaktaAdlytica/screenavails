@@ -5,7 +5,7 @@ import { DefinitionRows, DemoBadge, Icon, LinkButton, PageFrame, Territory } fro
 import { readLocal, recordEvent, writeLocal } from './storage.js';
 
 const query = new URLSearchParams(window.location.search);
-const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const dateFormat = new Intl.DateTimeFormat('en-GB', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const date = value => dateFormat.format(new Date(value + 'T00:00:00Z'));
 const caseKeys = ['north', 'ivory'];
 
@@ -35,7 +35,7 @@ export function BuyerAccount() {
   ];
   return <>
     <PageFrame kicker="Simulated buyer account" title="Morrowbank Distribution evaluation" description="See which people, records and comparison rules a scoped evaluation would need." actions={<><LinkButton to="/demo/workbench">Open the case workbench</LinkButton><LinkButton to="/pilot" variant="outline">Review pilot prerequisites</LinkButton></>}><div className="buyer-card"><DemoBadge /><DefinitionRows rows={facts.slice(0, 5)} /></div></PageFrame>
-    <section className="section buyer-overview"><div><h2>Proposed evaluation</h2><DefinitionRows rows={facts.slice(5)} /></div><div className="buyer-activity"><h2>Simulated activity</h2><p><strong>Nov 10, 2026</strong> · Reviewed the North Relay sample.</p><p><strong>Nov 17, 2026</strong> · Requested a scope conversation in the simulation.</p></div></section>
+    <section className="section buyer-overview"><div><h2>Proposed evaluation</h2><DefinitionRows rows={facts.slice(5)} /></div><div className="buyer-activity"><h2>Simulated activity</h2><p><strong>10 Nov 2026</strong> · Reviewed the North Relay sample.</p><p><strong>17 Nov 2026</strong> · Requested a scope conversation in the simulation.</p></div></section>
   </>;
 }
 
