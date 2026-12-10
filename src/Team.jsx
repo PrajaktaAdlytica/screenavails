@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import './team-media/team.css';
 
 const team = [
   {

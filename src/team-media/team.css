@@ -43,7 +43,7 @@
 }
 @media(prefers-reduced-motion:reduce){.team-kit *,.team-kit *::after{transition:none!important}}
 .team-kit{isolation:isolate}.team-kit .layout{max-width:1440px;margin-inline:auto}.team-kit .profile:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.team-kit .sheet{--sheet:url("/team-media/portraits.webp")}
+.team-kit .sheet{--sheet:url("./portraits.webp")}
 
 .team-kit .identity {display:block;white-space:normal;min-width:0;font:inherit}
 .team-kit .team-intro {max-width:100%}
