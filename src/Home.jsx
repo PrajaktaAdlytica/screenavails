@@ -1,3 +1,4 @@
+import {TeamSection} from './Team.jsx';
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { company, modules, pilotSteps, scorecard, solutions, story } from './content.js';
@@ -228,6 +229,7 @@ export function Home({ stage, onStage, motion }) {
     <section className="section home-pilot"><div className="section-heading" data-reveal><p className="eyebrow">Paid Rights Availability evaluation</p><h2>Replay past offers with the people who made the calls.</h2><p>Bring executed agreements and amendments, an authorized set of 100 eligible titles, a baseline and a named reviewer. Agree the criteria before the comparison starts.</p><LinkButton to="/pilot" surface="homepage-pilot">See pilot scope and prerequisites</LinkButton></div><div className="pilot-tables"><ol>{pilotSteps.map(([title, detail]) => <li key={title}><strong>{title}</strong><p>{detail}</p></li>)}</ol><div><h3>Evaluation scorecard</h3>{scorecard.map(([metric]) => <p key={metric}><Icon name="check-circle" size={17} />{metric}</p>)}<a href="/resources/evaluation-scorecard">View the comparison criteria</a></div></div></section>
     <section className="section home-pricing" id="pricing"><div className="section-heading" data-reveal><p className="eyebrow">Proposed pricing</p><h2>Scope the evaluation around your catalog.</h2></div><PriceCards /></section>
     <FAQ />
+    <TeamSection />
     <section className="section home-about"><div data-reveal="left"><p className="eyebrow">About ScreenAvails</p><h2>Built around the work of a rights desk.</h2><p>ScreenAvails is being developed for independent distributors working across multiple territories and platforms.</p><a href="/about">About ScreenAvails</a> <a href="/contact">Contact us</a></div><img src="/media/north-relay.webp" alt="North Relay film still" loading="lazy" width="1000" height="1000" /></section>
   </>;
 }

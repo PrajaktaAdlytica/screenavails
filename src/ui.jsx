@@ -158,7 +158,7 @@ const footerGroups = [
   ['Product', [['Platform', '/platform'], ...modules.map(module => [module.name, '/products/' + module.slug])]],
   ['Rights workflows', [['All use cases', '/solutions'], ...solutions.map(solution => [solution.name, '/solutions/' + solution.slug])]],
   ['Evaluation', [['Public demo', '/demo'], ['Paid pilot', '/pilot'], ['Pricing', '/pricing'], ['Evaluation scorecard', '/resources/evaluation-scorecard'], ['Research sources', '/sources']]],
-  ['Company', [['About', '/about'], ['News', '/news'], ['Trust and governance', '/trust'], ['Contact', '/contact'], ['Workspace sign in', '/sign-in']]],
+  ['Company', [['About', '/about'], ['Team', '/team/'], ['News', '/news'], ['Trust and governance', '/trust'], ['Contact', '/contact'], ['Workspace sign in', '/sign-in']]],
 ];
 
 export function Footer({ motion, setMotion, showPilot }) {

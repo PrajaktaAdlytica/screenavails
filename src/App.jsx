@@ -1,3 +1,4 @@
+import {TeamPage} from './Team.jsx';
 import React, { useEffect, useRef, useState } from 'react';
 import { BuyerAccount, DemoLanding, Workbench } from './Demo.jsx';
 import { Home } from './Home.jsx';
@@ -22,6 +23,7 @@ const routes = {
   '/trust': [Information, 'Trust'],
   '/resources/evaluation-scorecard': [EvaluationScorecard, 'Evaluation scorecard'],
   '/sources': [SourcesPage, 'Sources'],
+  '/team': [TeamPage, 'Team'],
   '/about': [Information, 'About'],
   '/news': [News, 'News'],
   [funding.path]: [FundingNews, `${funding.amount} in funding from ${funding.investor}`],
